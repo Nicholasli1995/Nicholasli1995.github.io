@@ -2,7 +2,7 @@
 layout: page
 title: projects
 permalink: /projects/
-description: A growing collection of your cool projects.
+description: Here is a list of selected projects I have led. More project write-ups are on the way—stay tuned!
 nav: true
 nav_order: 3
 display_categories: [work, fun]
