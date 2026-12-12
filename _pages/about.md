@@ -32,7 +32,7 @@ I obtained my Ph.D. from the Department of Computer Science and Engineering at *
 - **3D Representation & Simulation:** Representation, processing, and simulation of 3D models.
 
 <div style="text-align: right; font-size: small; margin-top: 2rem; color: var(--global-text-color-light);">
-  <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+  <script defer src="https://events.vercount.one/js"></script>
   <span id="busuanzi_container_site_pv">Total Views: <span id="busuanzi_value_site_pv"></span></span>
   &nbsp;&middot;&nbsp;
   <span id="busuanzi_container_site_uv">Visitors: <span id="busuanzi_value_site_uv"></span></span>
